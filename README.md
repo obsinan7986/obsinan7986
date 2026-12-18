@@ -48,10 +48,11 @@
   <tr>
     <td width="30%" align="center" valign="middle">
       <img
-        src="./assets/profile-avatar.png"
+        src="https://avatars.githubusercontent.com/u/185522313?v=4"
         alt="Portrait of Obsa Tesfaye (@obsinan7986)"
         width="180"
       />
+      <!-- Optional: upload assets/profile-avatar.png to your repo and change src to "./assets/profile-avatar.png" for the circular cyan-ringed frame -->
       <p><sub><strong>Obsa Tesfaye</strong><br /><code>@obsinan7986</code> &middot; Ethiopia</sub></p>
     </td>
     <td width="70%" valign="top">
@@ -69,7 +70,7 @@
         </tr>
         <tr>
           <td><strong>Languages</strong></td>
-          <td>Afaan Oromo &middot; English</td>
+          <td>Afaan Oromo &middot; Amharic &middot; English</td>
         </tr>
         <tr>
           <td><strong>Interests</strong></td>
@@ -270,4 +271,3 @@
     width="100%"
   />
 </div>
-
